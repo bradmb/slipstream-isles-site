@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#041834">
+  <title>Slipstream Isles · Drive, surf and fly</title>
+  <meta name="description" content="Coming Soon. Take one car from the streets to the sea and sky. Watch the gameplay trailer, meet the cars and explore four ways to play Slipstream Isles.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Slipstream Isles">
+  <meta property="og:description" content="Coming Soon. Smash through town, surf the flood and glide over the bay in the same car.">
+  <meta property="og:image" content="media/poster.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="An orange sports car with its wings out over the sparkling blue bay of Port Sol.">
+  <link rel="icon" href="media/isles.svg">
+  <link rel="stylesheet" href="isles.css">
+  <script defer src="isles.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the game</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3q0-2 2-1l15 9q1.5 1 0 2L7 22q-2 1-2-1Z"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M8 20H4v-4m12 4h4v-4"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="road" viewBox="0 0 44 28"><path d="m3 21 1-7 7-2 6-7h13l6 7 5 2v7h-5m-8 0H16m-8 0H3m8-9h25M23 6v6"/><circle cx="12" cy="21" r="4"/><circle cx="32" cy="21" r="4"/></symbol>
+  <symbol id="water" viewBox="0 0 44 28"><path d="m4 12 37-1-6 7M14 11l4-7h10l5 7M4 12l5 6M2 23q3 4 10 0 5-4 10 0t10 0q5-4 10 0"/></symbol>
+  <symbol id="air" viewBox="0 0 44 28"><path d="m3 6 3 10 9 2 2 4h10l2-4 9-2 3-10M6 16l9-2 3-6h8l3 6 9 2m-23-2h14M18 18h1m6 0h1"/></symbol>
+</svg>
+
+<header class="header" id="top">
+  <div class="wrap topbar">
+    <a href="#top" class="badge" aria-label="Slipstream Isles home"><img src="media/isles.svg" alt="" width="46" height="46"></a>
+    <nav aria-label="Main">
+      <a href="#modes"><span>Game </span>modes</a>
+      <a href="#garage">Garage</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+    <span class="announcement">Coming Soon</span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="name">
+    <picture class="scene">
+      <source media="(max-width: 579px), (max-width: 760px) and (min-height: 521px)" srcset="media/air-center.webp">
+      <img src="media/air.webp" fetchpriority="high" width="1920" height="1080" alt="Tidewing 07 glides over Port Sol with its wings spread, a lighthouse and Ferris wheel behind it.">
+    </picture>
+    <div class="wrap hero-inner">
+      <div class="mast">
+        <h1 id="name"><img class="logo" src="media/logo.webp" alt="Slipstream Isles" width="1350" height="574" fetchpriority="high"></h1>
+        <p>Smash through town, surf the flood and glide over the bay in the same car.</p>
+        <a class="action watch" href="media/trailer.mp4">
+          <svg aria-hidden="true"><use href="#play"/></svg> Watch trailer <span>0:56</span>
+        </a>
+      </div>
+      <div class="hero-foot">
+        <a href="#modes" class="down"><svg aria-hidden="true"><use href="#next"/></svg> Explore the islands</a>
+        <div class="forms enhanced" role="group" aria-label="See the car transform">
+          <button data-form="road" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#road"/></svg>Drive</button>
+          <button data-form="water" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#water"/></svg>Surf</button>
+          <button data-form="air" type="button" aria-pressed="true"><svg aria-hidden="true"><use href="#air"/></svg>Fly</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="islands" id="modes" aria-labelledby="mode-heading">
+    <div class="trim"></div>
+    <div class="wrap">
+      <h2 id="mode-heading">Four ways <em>to play</em></h2>
+      <div class="itinerary">
+        <div class="modes enhanced" role="group" aria-label="Choose a game mode">
+          <button type="button" aria-pressed="true" data-mode="freeroam"><span class="mode-art"></span>Freeroam<svg aria-hidden="true"><use href="#next"/></svg></button>
+          <button type="button" aria-pressed="false" data-mode="escape"><span class="mode-art"></span>Escape<svg aria-hidden="true"><use href="#next"/></svg></button>
+          <button type="button" aria-pressed="false" data-mode="race"><span class="mode-art"></span>Race<svg aria-hidden="true"><use href="#next"/></svg></button>
+          <button type="button" aria-pressed="false" data-mode="explore"><span class="mode-art"></span>Explore<svg aria-hidden="true"><use href="#next"/></svg></button>
+        </div>
+        <div class="destinations" aria-live="polite">
+          <article id="freeroam">
+            <img loading="lazy" src="media/freeroam.webp" width="1344" height="756" alt="Tidewing 07 cruises past palm trees in Canopy Wilds.">
+            <h3>Take the scenic shortcut</h3>
+            <p>Point the car straight through a surf shop. Hit the water and out comes the hull. Catch a ramp and the wings unfold. Where you land is up to you.</p>
+          </article>
+          <article id="escape">
+            <img loading="lazy" src="media/escape.webp" width="1344" height="756" alt="A lime-green off-roader rides the crest of a wave through Port Sol.">
+            <h3>Ride the flood</h3>
+            <p>A wall of water is chasing you. Outrun it or let it catch you, carve across the crest and boost back into the lead.</p>
+          </article>
+          <article id="race">
+            <img loading="lazy" src="media/race.webp" width="1344" height="756" alt="Five cars jostle for the front at the start of Sunwheel Circuit.">
+            <h3>Beat the pack</h3>
+            <p>Squeeze between rivals and follow the gold gates across land and water. Warm up on Harbor Sprint, then test your cornering on Sunwheel Circuit.</p>
+          </article>
+          <article id="explore">
+            <img loading="lazy" src="media/explore.webp" width="1344" height="756" alt="Two children and their parent ride a raft down a blue waterslide.">
+            <h3>Put down roots</h3>
+            <p>Build a home in Beacon Bay, adopt up to two kids and bring home a pet. See the kids off to school, then take the whole family to Splash Summit.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="garage" class="garage" aria-labelledby="garage-heading">
+    <div class="wrap">
+      <h2 id="garage-heading">Pick <em>your ride</em></h2>
+      <p class="deck">Every one can drive, skim and glide. Choose a shape here and give it your own color in the game.</p>
+      <div class="lineup">
+        <figure class="showroom" aria-live="polite" aria-atomic="true">
+          <img loading="lazy" src="media/garage-0.webp" width="1200" height="676" alt="Tidewing 07, an orange sports car with twin racing stripes.">
+          <figcaption>Tidewing 07</figcaption>
+        </figure>
+        <div class="cars enhanced" role="group" aria-label="Select a car to see in the showroom">
+          <button type="button" aria-pressed="true"><span></span>Tidewing 07</button>
+          <button type="button" aria-pressed="false"><span></span>Dunehound</button>
+          <button type="button" aria-pressed="false"><span></span>Solstice</button>
+          <button type="button" aria-pressed="false"><span></span>Vortex</button>
+          <button type="button" aria-pressed="false"><span></span>Ironcrest</button>
+          <button type="button" aria-pressed="false"><span></span>Bluejay</button>
+          <button type="button" aria-pressed="false"><span></span>Bumble</button>
+          <button type="button" aria-pressed="false"><span></span>Starling</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+    <div class="wrap">
+      <h2 id="gallery-heading">Island <em>snapshots</em></h2>
+      <div class="prints">
+        <a href="media/vista.webp"><img loading="lazy" src="media/vista.webp" width="1344" height="756" alt="A winged car rises above the bay at sunset"><span>Golden hour</span></a>
+        <a href="media/spray.webp"><img loading="lazy" src="media/spray.webp" width="1344" height="756" alt="Water beads on the orange hood and on the camera lens as the car skims the bay"><span>Bow spray</span></a>
+        <a href="media/glacier.webp"><img loading="lazy" src="media/glacier.webp" width="1344" height="756" alt="An orange coupe on a road between giant ice spires"><span>Prism Glacier</span></a>
+        <a href="media/volcano.webp"><img loading="lazy" src="media/volcano.webp" width="1344" height="756" alt="An orange car on the lava-lined road at Ember Atoll"><span>Ember Atoll</span></a>
+        <a href="media/home.webp"><img loading="lazy" src="media/home.webp" width="1344" height="756" alt="A newly built two-story house below a yellow construction crane"><span>Home in Beacon Bay</span></a>
+        <a href="media/swim.webp"><img loading="lazy" src="media/swim.webp" width="1344" height="756" alt="A family swimming along the edge of the blue bay"><span>Into the water</span></a>
+        <a href="media/summit.webp"><img loading="lazy" src="media/summit.webp" width="1344" height="756" alt="Visitors ride the crests in inflatable tubes at Wave Bay"><span>Splash Summit</span></a>
+        <a href="media/alpine.webp"><img loading="lazy" src="media/alpine.webp" width="1344" height="756" alt="Skis beneath the wheels of an orange rally car throw up fresh powder"><span>Frostline Peaks</span></a>
+        <a href="media/lunch.webp"><img loading="lazy" src="media/lunch.webp" width="1344" height="756" alt="Children gather at red and blue tables in the school cafeteria"><span>Lunch in Beacon Bay</span></a>
+      </div>
+      <div class="wallpapers">
+        <h3>Take a wallpaper</h3>
+        <a href="media/poster.jpg" download="Slipstream-Isles-Desktop.jpg"><svg aria-hidden="true"><use href="#save"/></svg>Desktop <span>1920 × 1080</span></a>
+        <a href="media/phone.jpg" download="Slipstream-Isles-Phone.jpg"><svg aria-hidden="true"><use href="#save"/></svg>Phone <span>1080 × 1920</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="back"><img src="media/isles.svg" alt="" width="48" height="48">Slipstream Isles</a>
+    <p>Coming Soon</p>
+    <a class="watch" href="media/trailer.mp4"><svg aria-hidden="true"><use href="#play"/></svg>Watch trailer</a>
+  </div>
+</footer>
+
+<dialog id="player" aria-labelledby="trailer-title">
+  <header>
+    <h2 id="trailer-title">Gameplay trailer</h2>
+    <button type="button" class="close" aria-label="Close trailer" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button>
+  </header>
+  <video controls playsinline preload="none" width="1280" height="720" aria-label="Slipstream Isles gameplay trailer" aria-describedby="description"></video>
+  <details>
+    <summary>Trailer description</summary>
+    <p id="description">An orange coupe races through Port Sol and unfolds a hull in the bay. Spray beads on the hood and camera lens. Wings open as the car takes flight. A lime-green truck surfs a flood, then a pink roadster overtakes four rivals and wins a race. In Explore, a house goes up in time-lapse. Children eat lunch at school. A parent and two kids take a lift, ride a raft down a slide and swim together. Guests float in a wave pool. The orange coupe holds its place on screen as city streets give way to forest, lava, ice and snow. It takes a ski jump and glides into the sunset. The music softens as the title and Coming Soon appear. There’s no dialogue.</p>
+  </details>
+  <a href="media/trailer.mp4" class="direct" hidden>Open the video file</a>
+</dialog>
+
+<dialog id="lightbox" aria-label="Island snapshots">
+  <header>
+    <h2 aria-live="polite"></h2>
+    <button type="button" class="close" aria-label="Close gallery" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button>
+  </header>
+  <img alt="" width="1344" height="756">
+  <div class="pager">
+    <button class="prev" type="button" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#next"/></svg></button>
+    <span></span>
+    <button class="next" type="button" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#next"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>

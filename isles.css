@@ -1,0 +1,322 @@
+@font-face {
+  font-family: Barlow;
+  src: url("fonts/Barlow-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Barlow;
+  src: url("fonts/Barlow-BlackItalic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+:root {
+  --ink: #041834;
+  --foam: #fff8de;
+  --teal: #46f5e1;
+  --sun: #ffce50;
+  --orange: #ff7236;
+  --muted: #c4dcea;
+  --text: 700 1.12rem/1.55 Barlow, sans-serif;
+  --title: italic 900 1em/1 Barlow, sans-serif;
+  --width: min(88vw, 1392px);
+}
+* {box-sizing: border-box}
+html {scroll-behavior: smooth}
+body {background: var(--ink); color: var(--foam); font: var(--text); margin: 0}
+a {color: inherit; text-decoration: none}
+h1,h2,h3,p,figure {margin: 0}
+h2,h3,.action,.modes button,.forms button,.showroom figcaption,.back,.pager {
+  font: var(--title);
+  text-transform: uppercase;
+}
+h2 {font-size: clamp(3rem, 6.1vw, 6.2rem); letter-spacing: -.032em}
+em {color: var(--teal)}
+h3 {font-size: clamp(1.5rem, 2.5vw, 2.5rem); letter-spacing: -.02em}
+img {max-width: 100%; display: block; height: auto}
+button {border: 0; padding: 0; color: inherit; background: none; font: inherit; cursor: pointer}
+svg {width: 1.35em; height: 1.35em; stroke: currentColor; fill: none; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; flex: none}
+svg:has([href="#play"]) {stroke: none}
+.symbols {position: absolute; width: 0; height: 0; pointer-events: none}
+.wrap {width: var(--width); margin-inline: auto}
+.skip {position: absolute; top: .6rem; left: 1rem; z-index: 9; padding: .6em .9em; background: var(--ink)}
+.skip:not(:focus) {transform: translateY(-170%)}
+:focus-visible {outline: 4px solid white; outline-offset: 5px; box-shadow: 0 0 0 9px var(--ink); z-index: 2}
+[hidden], html:not(.ready) .enhanced {display: none}
+::selection {color: var(--ink); background: var(--teal)}
+
+/* The upper edge follows the sky. Only the left and lower edges of the
+   scene are shaded, leaving the car in full daylight. */
+.header {position: absolute; top: 0; width: 100%; z-index: 3}
+.topbar,nav,.hero-foot,.down,.forms,.action,.forms button,
+.modes button,.wallpapers,.wallpapers a,footer .wrap,footer a,dialog header,.pager {
+  display: flex;
+  align-items: center;
+}
+.topbar {height: clamp(74px, 7vw, 98px); gap: clamp(25px, 3.3vw, 55px)}
+.badge {flex: none; filter: drop-shadow(0 3px 1px #04183445)}
+nav {gap: clamp(24px, 3.3vw, 65px)}
+nav a,.down,footer .watch {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: .065em;
+  color: white;
+  text-shadow: 0 2px 5px #041834ba;
+}
+nav a {padding-block: 12px; position: relative}
+nav a::after {
+  content:""; position:absolute; inset:auto 0 7px; height:3px; background:var(--teal);
+  transform:skew(-24deg) scaleX(0); transform-origin:left; transition:transform .18s;
+}
+nav a:hover::after,nav a:focus-visible::after {transform:skew(-24deg) scaleX(1)}
+.announcement {position:relative; isolation:isolate; margin-left:auto; margin-right:5px; padding:.47em .9em .53em; color:var(--ink); font:var(--title); font-size:clamp(1.15rem,1.6vw,1.6rem); white-space:nowrap}
+.announcement::before {content:""; position:absolute; inset:0; z-index:-1; transform:skew(-13deg); background:var(--sun); box-shadow:-3px 4px var(--orange),-4px 7px var(--ink)}
+.hero {position: relative; isolation: isolate; overflow: hidden; background: #006699}
+.hero-inner {min-height: clamp(660px, min(95svh, 58vw), 1080px); position: relative; display: flex; align-items: center}
+.scene,.hero::after {position: absolute; inset: 0; z-index: -1}
+.scene img {width: 100%; height: 100%; object-fit: cover; object-position: 53% 54%}
+.hero::after {
+  content: "";
+  background:
+    linear-gradient(180deg, #041834cc, transparent 22%, transparent 70%, #041834ab 90%, #041834c9),
+    linear-gradient(80deg, #041834ce 0%, #04183487 29%, #04183433 43%, transparent 55%);
+}
+.mast {width: 48%; padding-block: 90px 128px}
+h1 {margin-inline: -3% -2%}
+.logo {width: 100%; filter: drop-shadow(-4px 9px 1px #04183452)}
+.mast p {max-width: 20em; margin: clamp(13px, 1.9vw, 30px) 0 clamp(25px, 2.5vw, 40px); font-size: clamp(1.22rem, 1.87vw, 1.8rem); line-height: 1.28; text-wrap: balance; color: white; text-shadow: 0 2px 5px #041834}
+.action {position: relative; isolation: isolate; width: fit-content; margin-left: 9px; min-height: 64px; padding: .77em 1.17em .82em; color: var(--ink); font-size: clamp(1.36rem, 1.8vw, 1.85rem); gap: .52em; transition: transform .18s}
+.action::before {content: ""; position: absolute; z-index: -1; inset: 0; transform: skew(-13deg); background: var(--sun); box-shadow: -4px 6px var(--orange), -6px 10px #041834ce}
+.action svg {width: 1em; height: 1em}
+.action span {font: 700 .62em/1.5 Barlow,sans-serif; border-left: 2px solid #0418344d; padding-left: .87em; margin-left: .18em}
+.action:hover {transform: translate(4px,-4px)}
+.action:hover::before {background: #ffe27b}
+.hero-foot {position: absolute; bottom: clamp(60px, 5vw, 92px); width: 100%; justify-content: space-between}
+.down {gap: .66em; padding-block: 12px; font-size: .87rem}
+.down svg {transform: rotate(90deg); color: var(--teal); transition: translate .15s}
+.down:hover svg {translate: 0 .24em}
+.forms {gap: 4px; margin-right: 8px; filter: drop-shadow(0 4px 0 #04183491)}
+.forms button {position: relative; isolation: isolate; gap: .45em; padding: .72em 1.08em; font-size: clamp(1rem, 1.45vw, 1.42rem)}
+.forms button::before,.modes button::before {position: absolute; content: ""; inset: 0; background: var(--ink); z-index: -1; transform: skew(-12deg)}
+.forms button::before {border: 2px solid #a7e9f366}
+.forms [aria-pressed="true"] {color: var(--ink)}
+.forms [aria-pressed="true"]::before {background: var(--teal); border-color: var(--teal); box-shadow: -1px 4px white}
+.forms button:not([aria-pressed="true"]):hover::before {background: #155279; border-color: var(--teal)}
+.forms svg {width: 2.1em; height: 1.33em}
+
+/* Mode select echoes the in-game menu. */
+.islands,.garage,.gallery {position: relative; padding-block: clamp(52px, 6.5vw, 108px) clamp(78px, 9vw, 150px)}
+.islands {background: radial-gradient(ellipse at 85% 43%, #08375a 0%, transparent 67%)}
+.trim {position: absolute; inset: -3.8vw 0 auto; height: 4vw; background: var(--ink); clip-path: polygon(0 80%,100% 0,100% 100%,0 100%); overflow: hidden}
+.trim::before {position: absolute; content:""; inset: 0; background: linear-gradient(transparent 64%, var(--orange) 64% 74%, var(--sun) 74% 85%, var(--teal) 85% 100%); transform: skewY(-1.83deg) translateY(16%); transform-origin: left; clip-path: polygon(36% 0,100% 0,100% 100%,34% 100%)}
+.itinerary,.lineup {display: grid; gap: clamp(40px, 5vw, 88px); margin-top: clamp(30px, 4vw, 64px)}
+.itinerary {grid-template-columns: 32fr 68fr; align-items: start}
+.modes {display: grid; gap: clamp(9px, 1vw, 18px); margin-inline: .65em}
+.modes button {position: relative; isolation: isolate; gap: .54em; font-size: clamp(1.45rem, 2.1vw, 2rem); text-align: left; padding: .45em .9em .45em .55em; transition: transform .18s}
+.modes button::before {background: #0d3152}
+.modes button:hover::before {background: #155279}
+.mode-art {width: 2.7em; height: 2.43em; background: url("media/modes.svg") no-repeat left center / 400% auto; flex-shrink: 0}
+[data-mode="escape"] .mode-art {background-position: 33.333% center}
+[data-mode="race"] .mode-art {background-position: 66.667% center}
+[data-mode="explore"] .mode-art {background-position: 100% center}
+.modes svg {width: 1em; height: 1em; opacity: 0; margin-left: auto}
+.modes [aria-pressed="true"] {color: var(--ink); transform: translateX(.38em)}
+.modes [aria-pressed="true"]::before {background: var(--sun); box-shadow: -5px 4px var(--orange)}
+.modes [aria-pressed="true"] svg {opacity: 1}
+.destinations {min-width: 0}
+.destinations article {position: relative}
+.destinations img {width: 100%; box-shadow: -7px 7px 0 var(--teal)}
+.destinations h3 {margin-block: 1em .34em}
+.destinations p,.deck {font-size: clamp(1.07rem, 1.43vw, 1.35rem); line-height: 1.5}
+.destinations p {color: var(--muted); max-width: 65ch}
+html:not(.ready) .itinerary {display: block}
+html:not(.ready) .destinations {display: grid; grid-template-columns: repeat(auto-fit,minmax(min(350px, 100%),1fr)); gap: 3rem}
+
+/* Garage paint, tooling and thumbnails use the game's factory designs. */
+.garage {color: var(--ink); background: var(--foam); isolation: isolate; padding-block: clamp(64px, 7.3vw, 138px)}
+.garage::before {
+  position: absolute; content: ""; inset: 0; z-index: -1;
+  background: radial-gradient(#eb952e54 1.5px,transparent 1.8px) 0 0 / 10px 10px;
+  mask-image: linear-gradient(125deg, transparent 43%, #0008 83%);
+}
+.garage::after,.gallery::before {content: ""; display:block; position: absolute; left: 0; right: 0; top: -3vw; height: 3.1vw; background: inherit; clip-path: polygon(0 0,100% 100%,0 100%)}
+.garage em {color: #006681}
+.deck {max-width: 57ch; margin-top: 1em; color: #234460}
+.lineup {grid-template-columns: 59fr 41fr; align-items: center; gap: 4vw}
+.showroom {position: relative; min-width: 0}
+.showroom img {width: 100%; box-shadow: -7px 7px var(--ink)}
+.showroom figcaption {position: absolute; bottom: -.63em; left: 6%; padding: .26em .68em .33em; background: var(--ink); color: var(--foam); transform: rotate(-2deg); font-size: clamp(1.6rem, 3.3vw, 3.75rem); box-shadow: -4px 5px var(--teal)}
+.cars {display: grid; grid-template-columns: repeat(2, 1fr); gap: .46rem 1rem}
+.cars button {font-size: clamp(.95rem, 1.33vw, 1.33rem); padding: .05em .8em .38em; line-height: 1.2; position: relative; isolation: isolate}
+.cars button::before {position: absolute; content:""; inset: 0; transform: skew(-9deg); z-index: -1; background: #f2e5bd90}
+.cars button:hover::before {background:#ffe29c}
+.cars [aria-pressed="true"]::before {background:var(--sun); box-shadow: inset 0 0 0 3px var(--ink), -3px 4px var(--ink)}
+.cars span {display: block; aspect-ratio: 260/128; width: 76%; max-width: 162px; margin-inline: auto; background: url("media/cars.svg") no-repeat var(--col,0) var(--row,0) / 400% 200%; transition: translate .2s}
+.cars button:hover span {translate: 4px 0}
+.cars :nth-child(4n+2) {--col: 33.333%}
+.cars :nth-child(4n+3) {--col: 66.667%}
+.cars :nth-child(4n) {--col: 100%}
+.cars :nth-child(n+5) {--row: 100%}
+
+/* The gallery uses the actual game viewport ratio at every size. */
+.gallery {background: var(--ink); margin-top: 3vw; padding-bottom: clamp(48px, 6vw, 98px)}
+.gallery::before {background:var(--foam); clip-path:polygon(0 0,100% 0,100% 100%,0 0)}
+.prints {margin-top: clamp(28px,3.6vw,60px); display: grid; gap: 16px; grid-template-columns: repeat(3,minmax(0,1fr))}
+.prints a {position: relative; display:block; overflow: hidden}
+.prints img {width: 100%; transition: transform .28s}
+.prints span {position: absolute; inset: auto 0 0; padding: 2.2em .9em .6em; color: white; background: linear-gradient(transparent,#041834ed)}
+.prints a:hover img {transform: scale(1.065)}
+.prints a:hover span {color: var(--teal)}
+.wallpapers {margin-top: clamp(30px,4vw,68px); gap: clamp(.9rem, 2.5vw, 2.6rem); flex-wrap: wrap}
+.wallpapers h3 {margin-right: auto; color: var(--sun)}
+.wallpapers a {gap: .55em; padding-block: .6em; border-bottom: 2px solid var(--teal)}
+.wallpapers a:hover,footer a:hover {color: var(--teal)}
+.wallpapers a span {font-size: .89em; color: var(--muted)}
+.wallpapers svg {color: var(--teal)}
+footer {background: #031127; padding-block: 2rem}
+footer .wrap {justify-content: space-between; gap: 1.3rem}
+footer .back {gap: .6em; font-size: 1.35rem}
+footer .watch {gap: .6em; min-height: 46px}
+footer .watch svg {color: var(--sun); width: 1em}
+footer p {text-align: center; font:var(--title); font-size: 1.35rem; color: var(--sun)}
+
+/* Accessible, keyboard-dismissable native dialogs. */
+html:has(dialog[open]) {overflow: hidden}
+dialog {background: var(--ink); color: var(--foam); width: min(94vw, 1280px, calc(157dvh - 180px)); max-width: 100%; max-height: 96dvh; min-width: min(440px, 94vw); padding: 0; border: 0; border-bottom: 4px solid var(--teal)}
+dialog::backdrop {background: #010e20e8}
+dialog header,.pager {justify-content: space-between; padding: .38rem .78rem .38rem 1.2rem}
+dialog h2 {font-size: clamp(1.15rem, 2.6vw, 1.72rem)}
+dialog button {width: 46px; height: 46px; display: grid; place-items: center; background: #124364}
+dialog button:hover {background: var(--teal); color: var(--ink)}
+dialog button:focus-visible {outline-width: 2px; outline-offset: 2px; box-shadow: none}
+dialog video,dialog img {width: 100%; height: auto; display: block; aspect-ratio: 16/9; background:#000}
+.pager {padding-left: .78rem}
+.prev svg {transform: rotate(180deg)}
+dialog details {font-size: 1rem; padding: .8rem 1.2rem}
+dialog summary {cursor: pointer; width: fit-content; color: var(--teal)}
+dialog details p {margin-top: .6rem; max-width: 78ch}
+.direct {color: var(--sun); margin: 1rem}
+
+@media (max-width: 1100px) {
+  :root {--width: 90vw}
+  .scene img {object-position: 52% center}
+  .modes button {font-size: clamp(1.1rem, 2.36vw, 1.55rem); padding: .64em}
+  .mode-art {width: 2.35em; height: 2.12em}
+  .itinerary {grid-template-columns: 36fr 64fr; gap: 4vw}
+  .lineup {grid-template-columns: 54fr 46fr; gap: 3vw}
+  .cars {gap: .4rem .7rem}
+  .prints {grid-template-columns: repeat(2,minmax(0,1fr))}
+  nav a {font-size: .92rem}
+  footer .back {font-size: 1.06rem}
+  footer .watch {font-size: .86rem}
+}
+@media (max-width: 900px) {
+  .hero-inner {min-height: 590px}
+  .mast {padding-block: 100px 125px}
+  .mast p {font-size: 1.2rem}
+  .action {font-size: 1.16rem}
+  .down {font-size: .78rem}
+  .hero-foot {bottom: 42px}
+  .deck {max-width: 48ch}
+  .lineup {grid-template-columns: 1fr}
+  .showroom {width: min(94%, 620px); margin: auto}
+  .cars {margin-top: 1.65em; grid-template-columns: repeat(4, 1fr)}
+  .cars span {width: 90%}
+  .wallpapers {justify-content: space-around}
+  .wallpapers h3 {width: 100%; text-align: center}
+}
+@media (max-width: 760px) {
+  :root {--width: min(89vw, 560px)}
+  .header {background:linear-gradient(#041834c7,transparent)}
+  .topbar {height: 68px; justify-content: space-between; gap: 16px}
+  nav {flex: 1; justify-content: space-between; gap: 12px}
+  nav a {font-size: clamp(.72rem, 3.2vw, .94rem); letter-spacing: .025em}
+  .badge img {width: 36px; height: 36px}
+  .announcement {font-size:clamp(.87rem,3.76vw,1.15rem); padding-inline:.58em}
+  .badge,.down {display: none}
+  .hero {background:linear-gradient(#007eca,#8ee2ff 31%,#008caf 60%,#041834 89%)}
+  .hero::after {background: linear-gradient(0deg,#041834d9,transparent 33%)}
+  .hero-inner {display:block; padding-top: 64px; padding-bottom: 43px; min-height: 0}
+  .mast {display: flex; align-items: center; flex-direction: column; text-align: center; width: auto; padding:0}
+  h1 {width: min(83vw, 420px); z-index: 1}
+  .scene {inset: clamp(115px, 26vw, 170px) 0 auto; height: clamp(350px, 81vw, 510px); mask-image: linear-gradient(transparent, #000 23%, #000 71%, transparent)}
+  .scene img {object-position: 49% 50%}
+  .mast p {font-size: clamp(1.1rem, 4.55vw, 1.34rem); margin: clamp(194px, 40vw, 262px) 0 21px; max-width: 25em; text-wrap: balance}
+  .action {margin-left:0; font-size:1.25rem; min-height:54px}
+  .hero-foot {position:static; justify-content:center; margin-top: 29px}
+  .forms {margin-right: 0; gap: 3px}
+  .forms button {padding: .76em .89em; min-height: 48px; font-size: clamp(.9rem, 3.9vw, 1.1rem)}
+  .forms svg {width:1.8em}
+  h2 {font-size: clamp(2rem, 8.95vw, 3.7rem)}
+  .islands,.garage,.gallery {padding-block: 54px 66px}
+  .itinerary {display:block; margin-top: 22px}
+  .modes {display:grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 0 3px 24px}
+  .modes button {flex-direction: column; gap: 3px; font-size: clamp(.83rem, 3.55vw, 1.26rem); padding: 7px 3px 10px}
+  .modes button::before {transform: skew(-6deg)}
+  .mode-art {width: 3.3em; height: 2.97em}
+  .modes [aria-pressed="true"] {transform: none}
+  .modes [aria-pressed="true"]::before {box-shadow: -2px 4px var(--orange)}
+  .modes svg {display:none}
+  .destinations img,.showroom img {box-shadow:-4px 4px var(--teal)}
+  .destinations p,.deck {font-size: 1rem}
+  .lineup {margin-top: 22px}
+  .showroom {width:100%}
+  .showroom img {box-shadow:-4px 4px var(--ink)}
+  .cars {gap: 7px 5px; margin-top: 1.4rem}
+  .cars button {padding:.55em .18em .72em; font-size:clamp(.72rem, 2.94vw, .97rem)}
+  .cars span {width: 95%; margin-bottom:.22em}
+  .cars button::before {transform: skew(-5deg)}
+  .cars [aria-pressed="true"]::before {box-shadow: inset 0 0 0 2px var(--ink), -2px 3px var(--ink)}
+  .prints {gap: 8px}
+  .prints span {font-size: .91rem; padding: 1.3em .5em .48em}
+  .wallpapers {gap: .9rem}
+  footer .wrap {flex-direction:column; gap: .6rem}
+  footer .back {font-size:1.37rem}
+  footer .watch {font-size: 1rem}
+  dialog header,.pager {padding-block:6px}
+}
+@media (max-width: 440px) {
+  .wallpapers h3 {text-align:left}
+  .wallpapers a {width:100%}
+  .wallpapers a span {margin-left:auto}
+  .prints {margin-top: 23px}
+  .prints span {font-size:.82rem}
+}
+@media (max-width: 365px) {
+  .topbar {gap:12px}
+  nav {gap:7px}
+  nav a span {display: none}
+  .forms button {padding-inline:.63em}
+  .cars {grid-template-columns:repeat(2,1fr); gap: .6em}
+  .cars button {font-size: .94rem}
+  .modes button {font-size:.75rem}
+  .mast p {margin-top: 202px}
+  .prints {grid-template-columns:1fr}
+}
+@media (min-width: 580px) and (max-width: 960px) and (max-height: 520px) {
+  :root {--width: 90vw}
+  .topbar {height: 56px}
+  .badge img {width: 35px; height: 35px}
+  .scene {inset: 0; height: auto; mask-image: none}
+  .scene img {object-position: 52% center}
+  .hero::after {background: linear-gradient(95deg,#041834bf 0%,#04183482 32%,transparent 59%), linear-gradient(#041834a8,transparent 28%,transparent 70%,#041834a8)}
+  .hero-inner {display: flex; padding-block: 0; min-height: max(400px, 100svh)}
+  .mast {width: 48%; text-align: left; display: block; padding-block: 56px 74px}
+  .mast p {font-size: 1rem; margin-block: 8px 15px}
+  h1 {width: auto; max-width: 345px}
+  .action {margin-left: 6px; font-size: 1.04rem; min-height: 46px}
+  .hero-foot {position: absolute; bottom: 33px; justify-content: flex-end; margin: 0}
+  .forms button {font-size: .9rem; min-height: 44px}
+  .down {display: none}
+}
+@media (orientation:landscape) and (max-height: 550px) {
+  dialog {min-width: min(245px, 90vw); width: min(90vw, calc(160dvh - 160px))}
+  dialog header,.pager {padding: .2rem .5rem}
+  dialog button {width: 36px; height: 36px}
+  dialog details {padding-block: .3em}
+}
+@media (prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*::after,*::before {transition: none !important}
+}

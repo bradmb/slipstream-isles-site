@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="512" viewBox="0 0 1040 256">
+  <!-- Two pages of four original side profiles, each 260 by 128 design units. -->
+  <defs>
+    <g id="rim">
+      <circle r="23" fill="#071a2c" stroke="#061525" stroke-width="3"/>
+      <circle r="17" fill="#294560" stroke="#fff6dd" stroke-width="2.5"/>
+      <path fill="#e9f3ed" d="M-4-14 3-14 4-4 12-8 15-1 6 3 10 11 4 15 0 6-6 14-12 10-7 2-15-1-12-8-4-5Z"/>
+      <circle r="6" fill="#0d2843"/>
+      <circle r="3.2" fill="#22dded"/>
+    </g>
+    <path id="ground" fill="#0d223c" opacity=".4" d="M15 110Q33 100 132 100T247 110Q227 117 130 117T15 110Z"/>
+  </defs>
+  <g stroke-linejoin="round">
+    <!-- Tidewing. Deep inlet, high wing, warm cream twin stripe. -->
+    <use href="#ground"/>
+    <path stroke="#071b31" stroke-width="7" fill="#ff710c" d="M18 64 66 54 95 33 146 33 181 57 225 63 246 79 238 94 19 95 10 80Z"/>
+    <path fill="#c24024" d="M15 79 87 72 149 82 196 70 243 81 240 95 17 95Z"/>
+    <path fill="#fff6d8" d="M82 59 95 56 109 91 95 91ZM101 53l5-1 13 38h-5Z"/>
+    <path fill="#09253f" d="M66 56 96 35 145 35 179 57 140 58Z"/>
+    <path fill="#4e95b5" d="M109 39H139L157 52H100ZM82 52 100 38 95 52Z"/>
+    <path fill="#d6ffff" d="M113 39H138L144 44H108Z"/>
+    <path fill="#07213b" d="m15 65 6-14H8L5 42H57L54 50H37L35 61ZM122 75 164 66 152 81 124 84Z"/>
+    <path fill="#fffbe2" d="M211 66 227 68 238 76 216 74ZM64 57l33-25h49l4 3H98L70 57"/>
+    <path fill="#4bf9e9" d="M111 89h48l-5 4h-46ZM222 83l20-4 2 6-22 3Z"/>
+    <path fill="#ff3939" d="M14 66 37 64 34 72 14 75Z"/>
+    <path fill="#0b2542" d="M12 92H246V99H15Z"/>
+    <use href="#rim" x="56" y="89"/><use href="#rim" x="196" y="89"/>
+  </g>
+  <g stroke-linejoin="round" transform="translate(260)">
+    <!-- Dunehound. Open bed, light bar and all-terrain tires. -->
+    <use href="#ground"/>
+    <path stroke="#071b31" stroke-width="6" fill="#b2e932" d="M16 48H89L94 19 156 18 176 44 229 48 239 60 239 81 19 83 10 63Z"/>
+    <path stroke="#10243d" stroke-width="6" fill="none" d="M53 47 79 17 102 16M66 47 81 26M99 15H160"/>
+    <path fill="#17354c" d="M99 23H152L169 45H95ZM19 78H236V87H17ZM13 48H86V55H12Z"/>
+    <path fill="#4c9cbb" d="M106 27H119L118 41H102ZM126 27H149L158 41H124Z"/>
+    <path fill="#d8ffff" d="M126 27H149L152 31H126Z"/>
+    <path fill="#669c20" d="M15 67H232V79H16ZM82 57 102 76H88L68 57Z"/>
+    <path fill="#fffbce" d="M218 51 235 53 236 62 217 62ZM99 15H154V10H99ZM76 56 98 76H91L70 56ZM87 56 109 76H101L80 56Z"/>
+    <path fill="#0d2542" d="M110 53h13v4h-13ZM13 63 34 51 65 51 85 68 85 89 12 88ZM159 69 177 51 211 51 227 64 227 89H159ZM7 75H35V87H7M216 72H249V85H216ZM95 85H151V90H95Z"/>
+    <path fill="#ff5536" d="M10 54H21V65H12Z"/>
+    <g transform="translate(51 86) scale(1.26)"><use href="#rim"/></g><g transform="translate(193 86) scale(1.26)"><use href="#rim"/></g>
+  </g>
+  <g stroke-linejoin="round" transform="translate(520)">
+    <!-- Solstice. Bubble roof and a curved rocker panel. -->
+    <use href="#ground"/>
+    <path stroke="#071b31" stroke-width="7" fill="#04c7b0" d="M15 65Q23 55 55 52Q75 23 111 23Q137 24 162 52Q220 50 235 67L243 80 240 93 17 94 12 79Z"/>
+    <path fill="#e5fff4" d="M47 57Q76 17 116 23Q139 24 169 54L152 53 116 32 77 39 62 56Z"/>
+    <path fill="#0c2844" d="M63 53Q88 24 114 29Q133 29 159 53Z"/>
+    <path fill="#4c9cbb" d="M73 50Q81 39 97 35L96 50ZM104 34Q124 31 149 50H103Z"/>
+    <path fill="#d0ffff" d="M104 34Q122 33 132 40H104Z"/>
+    <path fill="#077591" d="M15 70Q46 46 77 69C122 88 167 53 233 76L238 92H16Z"/>
+    <path fill="#fff9ce" d="M19 60Q58 53 90 67C128 80 169 50 208 57Q175 59 134 72Q111 81 74 69Q46 57 19 66Z"/>
+    <path fill="#fffce2" stroke="#ffffff" stroke-width="3" d="M224 58Q238 61 238 73H227Z"/>
+    <path fill="#dae4e4" d="M7 80H32V90H8ZM216 84H248V92H216ZM79 89H169V94H79Z"/>
+    <path fill="#fb3046" d="M13 63H23V74H13Z"/>
+    <path fill="#0a233b" d="M104 58h15v4H104Z"/>
+    <use href="#rim" x="55" y="89"/><use href="#rim" x="193" y="89"/>
+  </g>
+  <g stroke-linejoin="round" transform="translate(780)">
+    <!-- Vortex. Low wedge silhouette, huge rear deck and tapered canopy. -->
+    <use href="#ground"/>
+    <path fill="#914bff" stroke="#071b31" stroke-width="7" d="M14 64 61 58 95 42 142 42 177 59 207 65 243 81 248 94H14Z"/>
+    <path fill="#172a50" d="M10 65 16 39H8L6 30 55 33 52 42 29 40 33 61ZM58 58 94 41H141L177 59ZM116 71 176 60 155 83H127Z"/>
+    <path fill="#7589e3" d="M97 46H140L164 57H86Z"/>
+    <path fill="#d5feff" d="M117 46H140L155 54H144Z"/>
+    <path fill="#6030bf" d="M15 78 69 64 123 91 174 72 241 91H14Z"/>
+    <path fill="#12e4ed" d="M78 66 110 82 98 66H109L134 91H119ZM211 68 245 82 232 84 210 74ZM17 61 50 61 41 68H16Z"/>
+    <path fill="#fff1dd" d="M69 58 92 39H143L150 43H97L77 58Z"/>
+    <path fill="#192442" d="M3 91H251V99H12ZM17 70H54V74H17Z"/>
+    <use href="#rim" x="56" y="89"/><use href="#rim" x="194" y="89"/>
+  </g>
+  <g stroke-linejoin="round" transform="translate(0 128)">
+    <!-- Ironcrest. Four-door crew cab, boxed bed and brushed steel steps. -->
+    <use href="#ground"/>
+    <path stroke="#071b31" stroke-width="7" fill="#e81d42" d="M10 42H77L81 15H160L182 41 229 42 244 54V86H14Z"/>
+    <path fill="#9c1636" d="M12 62H241V84H14ZM78 24H83V82H78ZM130 47H133V83H130Z"/>
+    <path fill="#122945" d="M87 20H157L177 45H84ZM10 39H75V46H10ZM13 70 31 55H66L83 72V90H13ZM160 71 175 55H215L230 69V89H159ZM8 81H247V89H8Z"/>
+    <path fill="#599fc6" d="M92 24H120V40H90ZM130 24H155L167 40H130Z"/>
+    <path fill="#d8ffff" d="M93 24H119L108 29H92ZM131 24H155L160 30H131Z"/>
+    <path fill="#fff0d6" d="M78 15H160L165 20H78ZM12 49H74V53H12ZM84 49H170L180 53H84ZM217 49H236V59H217Z"/>
+    <path fill="#182944" d="M88 51H103V56H88ZM135 51H150V56H135ZM231 61H245V79H230Z"/>
+    <path fill="#b2c6d1" d="M231 62H248V66H231ZM231 70H248V74H231ZM219 80H251V88H219ZM7 78H29V87H7ZM76 87H164V92H76Z"/>
+    <path fill="#ffad3f" d="M10 51H22V66H10ZM220 60H228V65H220Z"/>
+    <g transform="translate(49 88) scale(1.16)"><use href="#rim"/></g>
+    <g transform="translate(195 88) scale(1.16)"><use href="#rim"/></g>
+  </g>
+  <g stroke-linejoin="round" transform="translate(260 128)">
+    <!-- Bluejay. Rounded surf bus, cream roof, tall glass and sea-foam stripe. -->
+    <use href="#ground"/>
+    <path fill="#179eff" stroke="#071b31" stroke-width="7" d="M24 90V38Q24 16 44 16H190Q211 16 220 35L234 62V89Q228 98 218 98H37Q24 98 24 90Z"/>
+    <path fill="#fff3ce" d="M25 38Q25 18 43 18H193Q210 18 218 35L228 56H25Z"/>
+    <path fill="#0e3154" d="M34 50V34Q34 25 45 25H186Q202 25 207 35L216 50Z"/>
+    <path fill="#62c6e7" d="M39 45V34Q39 29 46 29H75V45ZM82 29H125V45H82ZM132 29H167V45H132ZM174 29H188Q200 29 203 36L208 45H174Z"/>
+    <path fill="#deffff" d="M44 29H70L59 34H40ZM84 29H114L105 34H84ZM134 29H160L150 34H134ZM175 29H190L199 34H175Z"/>
+    <path fill="#1957ae" d="M25 80Q56 53 94 73T164 78Q203 59 233 78V95H29Z"/>
+    <path fill="#a5ffef" d="M25 62H230V66H25ZM80 85Q107 96 143 78T205 67Q180 66 144 87T80 85Z"/>
+    <path fill="#ffffff" d="M135 78Q154 59 177 69Q163 69 156 80Q150 72 135 78Z"/>
+    <path fill="#0b2646" d="M82 52H86V89H82ZM168 52H172V89H168ZM92 55H105V60H92ZM151 55H163V60H151ZM18 90H240V98H20Z"/>
+    <path fill="#fff4ce" d="M215 65Q231 61 233 73L226 80H216ZM16 86H34V95H16ZM220 86H242V95H220Z"/>
+    <path fill="#ff5a46" d="M24 65H34V79H24Z"/>
+    <g transform="translate(59 93) scale(.9)"><use href="#rim"/></g>
+    <g transform="translate(193 93) scale(.9)"><use href="#rim"/></g>
+  </g>
+  <g stroke-linejoin="round" transform="translate(520 128)">
+    <!-- Bumble. Short rally hatch with black checks, roof spoiler and round lamps. -->
+    <use href="#ground"/>
+    <path fill="#ffcc08" stroke="#071b31" stroke-width="7" d="M26 83 31 51 54 24H144L174 53Q215 55 226 66L232 92H25Z"/>
+    <path fill="#273248" d="M30 17H145L157 28H57L38 27ZM41 54 61 29H142L171 56ZM21 86H236V97H22Z"/>
+    <path fill="#5dadd1" d="M56 50 68 34H92V50ZM100 34H138L157 50H100Z"/>
+    <path fill="#d5ffff" d="M69 34H88L79 40H64ZM102 34H137L145 41H102Z"/>
+    <path fill="#ff8116" d="M28 73H224V86H26ZM172 57H201L195 63H171Z"/>
+    <path fill="#fff5d5" d="M74 64H174V85H74ZM55 28H146L150 31H52Z"/>
+    <path fill="#10243d" d="M74 64h10v10H74ZM94 64h10v10H94ZM114 64h10v10h-10ZM134 64h10v10h-10ZM154 64h10v10h-10ZM84 74h10v11H84ZM104 74h10v11h-10ZM124 74h10v11h-10ZM144 74h10v11h-10ZM164 74h10v11h-10Z"/>
+    <circle cx="218" cy="67" r="12" fill="#fff9db" stroke="#132941" stroke-width="4"/>
+    <circle cx="222" cy="65" r="5" fill="#fff"/>
+    <path fill="#ee343f" d="M27 54H43V69H26Z"/>
+    <use href="#rim" x="65" y="89"/><use href="#rim" x="184" y="89"/>
+  </g>
+  <g stroke-linejoin="round" transform="translate(780 128)">
+    <!-- Starling. Open cockpit, twin upright fins, inset pods and a low screen. -->
+    <use href="#ground"/>
+    <path fill="#9b246e" stroke="#071b31" stroke-width="6" d="M39 69 32 14 45 18 70 64Z"/>
+    <path fill="#ff1898" stroke="#071b31" stroke-width="6" d="M17 76 8 24 24 28 54 61 85 58 95 65 149 65 167 56Q209 55 236 78L247 93H15Z"/>
+    <path fill="#152b4c" d="M83 57Q85 36 100 42L108 60H125L117 50H136L158 64H94ZM100 70H163L143 86H113ZM8 91H250V98H8Z"/>
+    <path fill="#65eefe" stroke="#0e2747" stroke-width="4" d="M127 62 123 38Q149 43 160 62Z"/>
+    <path fill="#e2ffff" d="M128 42 147 49 134 48Z"/>
+    <path fill="#aa1b77" d="M14 74 83 64 107 90H17ZM153 86Q175 64 205 68L235 86Z"/>
+    <path fill="#fff5d9" d="M15 32 22 34 45 60 34 60ZM67 59 83 57 111 84 95 76ZM165 56Q200 52 220 67L195 63 170 63Z"/>
+    <path fill="#53f3df" d="M78 73Q114 96 170 80L148 92H85ZM208 69 235 77 240 84 216 79ZM18 62H45L37 68H18Z"/>
+    <path fill="#ffe076" d="M120 74 125 66 128 73 137 75 128 79 124 87 121 79 113 77Z"/>
+    <use href="#rim" x="53" y="89"/><use href="#rim" x="196" y="89"/>
+  </g>
+</svg>

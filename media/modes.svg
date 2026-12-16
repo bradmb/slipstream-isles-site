@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 800 180">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff065"/><stop offset=".72" stop-color="#ff9329"/><stop offset="1" stop-color="#ff6331"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#ffb031"/><stop offset="1" stop-color="#ff3755"/>
+    </linearGradient>
+    <linearGradient id="sea" x1=".48" y1="0" x2=".62" y2="1">
+      <stop stop-color="#46f5e1"/><stop offset=".56" stop-color="#04c0ec"/><stop offset="1" stop-color="#1873d5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- A ribbon of asphalt heading for an island in the sun. -->
+  <g stroke-linejoin="round">
+    <circle cx="99" cy="91" r="72" fill="#10243d" stroke="#0a2440" stroke-width="7"/>
+    <circle cx="99" cy="89" r="70" fill="url(#sun)" stroke="#fff6ce" stroke-width="4"/>
+    <path fill="#fff7d7" d="M97 64h70q-4-10-17-8-5-13-19-10-11 2-12 11-15-2-22 7Z"/>
+    <path fill="#fff7d7" d="M24 78h78l-12-6-28-2-21 3Z"/>
+    <path fill="#247098" d="M35 102 64 80 79 88 107 70 129 89 149 84 171 102Z"/>
+    <path fill="#0b4067" d="M34 99 69 88 109 101 143 80 159 78 173 101Z"/>
+    <path fill="#75d652" d="M104 99 143 80 159 78 134 89 130 94Z"/>
+    <path fill="#fff7d7" d="M21 100h157q-14 32-43 52l-52 8-36-25Z"/>
+    <path fill="url(#sea)" d="M21 103h155q-17 46-69 54l-48-14Z"/>
+    <path fill="#fffbe5" d="M120 109h37l-7 3h-29ZM147 119h33l-9 3h-33ZM117 125h22l-7 3h-18Z"/>
+    <path fill="#89d846" d="M16 138 34 114 71 95 95 103 124 102 97 113 122 132 149 150 72 165Z"/>
+    <path fill="#178e69" d="M16 139 36 113 78 102 65 117 93 122 63 150 86 167Z"/>
+    <path fill="#fff9da" d="M37 163Q65 132 110 121C142 114 103 108 90 104L103 103C142 108 151 118 125 130L113 136 151 163Z"/>
+    <path fill="#183b57" d="M51 163Q72 135 115 123C139 116 123 110 107 107Q154 119 115 133L101 139Q96 147 137 163Z"/>
+    <path fill="#ffcc3b" d="M78 158 84 151 97 160 96 165ZM84 143 96 137 91 144ZM104 132 112 129 114 130 107 134Z"/>
+    <path fill="#0a2945" d="M49 112Q68 83 41 44L50 39Q81 75 68 109Z"/>
+    <path fill="#146453" d="M51 55C26 11 86 20 97 37Q70 28 62 47C86 30 105 48 108 64L89 57 83 49 84 55 64 54Q88 66 68 84Q71 68 50 57Q26 68 30 88C8 71 28 53 39 48Q15 49 7 66C6 44 18 28 45 40Q26 20 20 26Q33 9 50 24Z"/>
+    <path fill="#64d94a" d="M51 51C34 25 72 15 93 35Q68 28 57 46Q81 35 97 50Q72 42 56 52L47 50Q15 38 10 62Q11 30 43 42L29 28Q42 26 51 51Z"/>
+    <path fill="none" stroke="#0f3b52" stroke-width="3" stroke-linecap="round" d="M114 30q7-2 10 4 2-7 9-7M140 39q4-1 7 2 1-5 6-5"/>
+    <path fill="#fff9df" d="m176 57 3 8 8 3-8 2-3 9-2-9-8-2 8-3ZM20 92l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+  </g>
+
+  <!-- Foam crest and a tiny runabout escaping the wave. -->
+  <g transform="translate(200)" stroke-linejoin="round">
+    <circle cx="99" cy="91" r="72" fill="#10243d" stroke="#0a2440" stroke-width="7"/>
+    <circle cx="99" cy="89" r="70" fill="url(#coral)" stroke="#fff6ce" stroke-width="4"/>
+    <circle cx="130" cy="58" r="22" fill="#ffdd4a"/>
+    <path fill="#fffbd2" d="M121 61h55l-10 4h-40ZM150 73h33l-7 3h-27Z"/>
+    <path fill="#193f73" d="M129 95 165 77 174 91 190 94 126 104Z"/>
+    <path fill="#123151" d="M3 126Q20 120 32 96C49 31 73 22 106 30Q149 34 146 78Q138 73 127 78Q124 58 108 62C79 71 94 106 125 109L176 104 155 140Q102 193 45 143Z"/>
+    <path fill="url(#sea)" d="M4 128Q40 113 49 69C58 38 84 29 108 34Q140 42 142 70Q136 67 134 72Q125 50 107 57C74 74 93 114 125 115L173 110 160 128 125 152 79 156 38 141Z"/>
+    <path fill="#116dc4" d="M29 137C75 123 61 45 108 53C81 64 74 104 109 123Q133 140 158 125Q129 161 94 157Z"/>
+    <path fill="#102e67" d="M57 146Q83 116 86 95C91 140 130 150 154 133Q99 180 57 146Z"/>
+    <path fill="#34f3db" d="M43 121Q59 101 64 73Q71 41 107 43Q79 46 69 75C61 99 64 105 43 121ZM14 135q19 7 35 4-16 10-35-4ZM68 148Q82 138 85 123Q89 141 110 152Z"/>
+    <path fill="#fffbea" d="M15 118Q29 104 34 89Q22 78 42 72Q31 53 48 53C41 43 61 31 66 36Q64 15 86 24Q100 8 110 29C132 13 134 38 134 38C160 35 145 55 145 55Q158 72 144 84C144 73 136 78 136 78Q132 80 125 77Q122 60 109 60Q126 52 134 67Q127 48 114 52C109 47 94 42 88 51Q78 44 67 59Q59 54 55 73Q46 71 45 89Q40 86 37 101Q33 97 15 118Z"/>
+    <path fill="#a1faff" d="M49 56Q58 38 72 43Q73 30 85 36Q99 22 106 40Q128 31 135 50Q125 41 113 43Q107 35 96 43Q82 37 77 48Q63 46 62 57Z"/>
+    <path fill="#fff9e4" d="M84 127Q115 134 134 120L168 110 186 107Q168 137 133 139Q113 145 84 127ZM74 157Q98 162 123 154Q111 172 74 157Z"/>
+    <g transform="rotate(-12 143 112)">
+      <path fill="#0c2846" d="M94 116 119 109 124 95 143 91 160 103 190 101 177 118 151 129 110 127Z"/>
+      <path fill="#44e7f5" d="M124 108 129 98 142 96 153 104Z"/>
+      <path fill="#ff6b26" d="M103 116 184 105 169 118 116 124Z"/>
+      <path fill="#fff8c4" d="M95 115 188 102 184 108 104 119Z"/>
+      <path fill="#ffd33c" d="M151 118 173 112 165 118 146 121Z"/>
+    </g>
+    <path fill="#fff" d="M70 109 103 122 75 118ZM85 104 110 116 97 105ZM154 140 181 133 168 142Z"/>
+    <g fill="#fffbe8"><circle cx="23" cy="68" r="5"/><circle cx="42" cy="30" r="4"/><circle cx="31" cy="43" r="3"/><circle cx="21" cy="89" r="3"/><circle cx="125" cy="12" r="4"/><circle cx="155" cy="35" r="2"/><circle cx="111" cy="70" r="3"/></g>
+  </g>
+
+  <!-- The flag follows a pair of matching cubic curves across four rows. -->
+  <g transform="translate(400)" stroke-linejoin="round">
+    <circle cx="99" cy="91" r="72" fill="#10243d" stroke="#0a2440" stroke-width="7"/>
+    <circle cx="99" cy="89" r="70" fill="url(#coral)" stroke="#fff6ce" stroke-width="4"/>
+    <path fill="#ffdc40" d="M4 125 161 87 141 117 186 110 96 152 130 123Z"/>
+    <path fill="#ff8a29" d="M16 152 144 118 115 143 54 157Z"/>
+    <path fill="#fffae4" d="M10 104 70 88 66 98ZM7 87 61 75 57 80ZM92 149 187 119 162 136Z"/>
+    <g transform="matrix(1 0 -.32 1 43 0)">
+      <path d="M40 35 C76 6 112 49 151 28L151 107C116 129 75 83 40 110Z" stroke="#132743" stroke-width="8" fill="#fff8d9"/>
+      <path fill="#132743" d="M40 35Q49 27 59 27V46Q49 47 40 54ZM77 28Q84 29 96 33V52Q88 50 77 47ZM114 36Q126 37 133 35V55Q126 57 114 55ZM59 46Q68 45 77 47V67Q68 65 59 66ZM96 52Q105 54 114 55V75Q105 74 96 72ZM133 55Q142 53 151 48V68Q141 73 133 75ZM40 73Q49 66 59 66V85Q49 86 40 92ZM77 67Q89 69 96 72V91Q85 88 77 86ZM114 75Q123 77 133 75V94Q123 96 114 94ZM59 85Q68 84 77 86V105Q67 102 59 104ZM96 91Q105 93 114 94V113Q105 112 96 109ZM133 94Q143 92 151 87V107Q143 111 133 113Z"/>
+      <path fill="#4b81c3" opacity=".2" d="M94 32Q112 39 124 36V114Q110 115 94 109Z"/>
+      <path stroke="#09233d" stroke-width="13" stroke-linecap="round" d="M37 27V147"/>
+      <path stroke="#c8f5ff" stroke-width="5" stroke-linecap="round" d="M36 29V143"/>
+      <circle cx="37" cy="24" r="7" fill="#ffdd50" stroke="#0c2344" stroke-width="4"/>
+    </g>
+    <path fill="#fffcc2" d="M51 24 55 38 68 42 55 46 51 60 47 46 34 42 47 38ZM171 70l3 10 10 3-10 3-3 10-3-10-10-3 10-3ZM98 126l3 9 9 3-9 3-3 8-3-8-9-3 9-3Z"/>
+  </g>
+  <!-- A red trail pack and a compass on the shore of a wooded lake. -->
+  <g transform="translate(600)" stroke-linejoin="round">
+    <circle cx="99" cy="91" r="72" fill="#10243d" stroke="#0a2440" stroke-width="7"/>
+    <circle cx="99" cy="89" r="70" fill="url(#sea)" stroke="#fff6ce" stroke-width="4"/>
+    <circle cx="123" cy="46" r="21" fill="#ffdf63"/>
+    <path fill="#fff9da" d="M90 48h72l-5-6-12-1-6-6-11 3-7 6h-20ZM26 65h60l-12-6-25 1Z"/>
+    <path fill="#224777" d="M31 89 73 62 83 70 113 39 143 75 152 69 178 97 26 101Z"/>
+    <path fill="#fff8d4" d="M92 61 113 39 132 62 118 55 113 61 110 55Z"/>
+    <path fill="#61c752" d="M28 95 59 75 91 94 129 79 174 95 159 114H34Z"/>
+    <path fill="#0e795b" d="M1 111 27 81 13 82 35 58 25 59 47 25 56 57 49 54 68 83 56 79 72 109ZM135 106 149 84 140 84 157 58 151 60 166 32 176 62 171 60 187 86 177 83 193 108Z"/>
+    <path fill="#9ce450" d="M31 57 47 25 43 49ZM16 82 38 57 34 74ZM5 110 30 81 27 99ZM157 57 166 32 166 51ZM144 84 158 61 157 77Z"/>
+    <path fill="#fffde2" d="M27 105H171L166 111H29Z"/>
+    <path fill="#07a7d1" d="M28 110H174L145 143 120 152H69L33 126Z"/>
+    <path fill="#82ffef" d="M21 116H85L65 120H30ZM98 128H165L147 134H87ZM98 114H187L150 119H103Z"/>
+    <path fill="#ffda6a" d="M12 146 43 126 110 146 180 141 157 157 104 169 45 157Z"/>
+    <g transform="rotate(-10 85 98)">
+      <path stroke="#10243d" fill="none" stroke-width="8" d="M62 62V43Q78 28 94 43V61"/>
+      <path fill="#fa6645" stroke="#10243d" stroke-width="7" d="M39 84Q39 54 62 54H103Q122 54 122 83L129 139Q122 157 89 156H56Q31 156 33 134Z"/>
+      <path fill="#bf2741" d="M42 92H119V145H42Z"/>
+      <path fill="#ff9639" stroke="#10243d" stroke-width="6" d="M38 65Q81 51 121 65L122 90Q84 106 38 90Z"/>
+      <path fill="#ffe78f" stroke="#10243d" stroke-width="4" d="M51 54H63V103H51ZM97 54H109V103H97Z"/>
+      <path fill="#ff7644" stroke="#10243d" stroke-width="6" d="M48 114Q78 104 103 115V145H48Z"/>
+      <path fill="#fff4db" d="M64 125H89V131H64Z"/>
+    </g>
+    <g transform="translate(142 127)">
+      <circle r="36" fill="#ffba36" stroke="#10243d" stroke-width="7"/>
+      <circle r="27" fill="#fffcda" stroke="#123057" stroke-width="4"/>
+      <path fill="#10243d" d="M-5-8 19-20 7 6-18 19Z"/>
+      <path fill="#f63a4f" d="M-5-8 19-20 7 6Z"/>
+      <circle r="5" fill="#fffbda" stroke="#10243d" stroke-width="2.8"/>
+    </g>
+    <path fill="#fffbd7" d="M26 28l4 10 9 3-9 3-4 10-3-10-9-3 9-3ZM141 66l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+  </g>
+</svg>
